@@ -1,0 +1,1 @@
+NoMoreSteelSeries is a batch file, that Copilot helped with, that terminates SteelSeries GG so it cant interrupt your game. noMoreSteelSeries was created after Steel Series GG crashed **Besiege** by interrupting it. noMoreSteelSeries can _ONLY_ be terminated from CMD, Powershell or Task Manager.
