@@ -1,0 +1,1 @@
+The fun fact files were written to practice C++, and was purely for fun, although was continued from UndertaleFunFact.cpp.
